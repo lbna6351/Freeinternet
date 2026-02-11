@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>free internet</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --main-blue:#0095f6;    
+  --main-gray:#8e8e8e;    
+  --border-gray:#555;     
+}
+
+body{
+  margin:0;
+  background:#2e2e2e; 
+  font-family:'Roboto', Arial, Helvetica, sans-serif;
+}
+
+.container{
+  max-width:350px;
+  margin:50px auto;
+  background:#3a3a3a; 
+  border:1px solid var(--border-gray);
+  border-radius:8px;
+  padding:40px 30px;
+  text-align:center;
+}
+
+/* الشعار */
+.logo-img {
+  width: 80px;        /* حجم الشعار مناسب */
+  height: 80px;       /* ارتفاع ثابت */
+  object-fit: contain; 
+  margin-bottom: 20px;
+}
+
+/* inputs */
+input{
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+  background:#3a3a3a; 
+  border:1px solid var(--border-gray);
+  border-radius:3px;
+  font-size:14px;
+  color:#fff;
+}
+
+/* button */
+button{
+  width:100%;
+  padding:10px;
+  background:var(--main-blue);
+  color:#fff;
+  border:none;
+  border-radius:5px;
+  font-weight:bold;
+  cursor:pointer;
+  font-size:14px;
+}
+
+/* divider */
+.divider{
+  display:flex;
+  align-items:center;
+  margin:20px 0;
+  color:var(--main-gray);
+  font-size:13px;
+}
+.divider::before,
+.divider::after{
+  content:"";
+  flex:1;
+  height:1px;
+  background:#dbdbdb;
+}
+.divider span{
+  margin:0 10px;
+}
+
+/* footer */
+.footer{
+  margin-top:20px;
+  font-size:14px;
+}
+.footer a{
+  color:var(--main-blue);
+  text-decoration:none;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <!-- الشعار -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Logo" class="logo-img">
+
+  <input type="email" placeholder="البريد الإلكتروني">
+  <input type="password" placeholder="كلمة السر">
+
+  <button>تسجيل الدخول</button>
+
+  <div class="divider"><span>أو</span></div>
+
+  <p style="color:var(--main-blue);font-weight:bold;">تسجيل الدخول عبر فيسبوك</p>
+
+  <p style="font-size:12px;color:#00376b;">هل نسيت كلمة السر؟</p>
+</div>
+
+<div class="container" style="margin-top:10px;padding:20px;">
+  <div class="footer">
+    ليس لديك حساب؟ <a href="#">إنشاء حساب</a>
+  </div>
+</div>
+
+</body>
+</html>
